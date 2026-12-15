@@ -1,4 +1,4 @@
-const CACHE='blue-diary-v17';
+const CACHE='blue-diary-v18';
 const FILES=['./','./index.html','./manifest.json','./sync.js'];
 
 self.addEventListener('install',event=>{
